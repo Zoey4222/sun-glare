@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter_runtime/
+
+# Local tooling
+.claude/
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+venv/
+env/
+
+# Generated outputs
+outputs*/
+
+# Large or private data by default
+data/*
+!data/README.md
+!data/sample/
+!data/sample/**
+
+# Temporary files
+*.log
+*.tmp

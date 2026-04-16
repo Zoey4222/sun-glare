@@ -1,0 +1,1 @@
+"""Sun glare analysis package."""

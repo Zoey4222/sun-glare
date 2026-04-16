@@ -1,0 +1,25 @@
+name: sunglare
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - pandas
+    - numpy
+    - scipy
+    - matplotlib
+    - seaborn
+    - geopandas
+    - pyproj
+    - shapely
+    - astral
+    - holidays
+    - statsmodels
+    - linearmodels
+    - dowhy
+    - econml
+    - scikit-learn
+    - jupyterlab
+    - ipykernel
+    - ipywidgets
